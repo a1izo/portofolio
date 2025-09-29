@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link href="css/styles.css" rel="stylesheet" type="text/css">
+  <title>Alex's Projects</title>
+</head>
+
+<body>
+  <nav>
+    <ul>
+        <li><b><a href="index.html">About</a></b></li> 
+        <li><b><a href="CV.html">CV</a></b></li>
+        <li><b><a href="projects.html">Projects</a></b></li> 
+    </ul>
+  </nav>
+
+ <main>
+  <section class="projects-hero band accent">
+    <div class="hero-inner">
+      <h1>Projects</h1>
+      <nav class="projects-jump">
+        <a href="#video-editing">Video Editing</a>
+        <a href="#arduino">Arduino</a>
+        <a href="#python">Python</a>
+      </nav>
+    </div>
+  </section>
+
+  <section id="video-editing" class="projects-section band dark">
+    <div class="section-inner">
+      <h2>Video Editing</h2>
+      <div class="carousel">
+        <article class="project-card">
+            <div class="media-wrap">
+              <video class="project-media" muted autoplay loop playsinline preload="metadata">
+                <source src="videos/track 10.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="overlay">
+              <p class="desc">Low effort edit that got viral for no reason</p>
+              <p class="tech"><b>Tools:</b> After Effects · Touch Designer</p>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="media-wrap">
+              <video class="project-media" muted autoplay loop playsinline preload="metadata">
+                <source src="videos/b2b.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="overlay">
+              <p class="desc">Live laugh love brat album</p>
+              <p class="tech"><b>Tools:</b> After Effects · Color Grading</p>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="media-wrap">
+              <video class="project-media" muted autoplay loop playsinline preload="metadata">
+                <source src="videos/pearl_3.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="overlay">
+              <p class="desc">Jigsaw falling into placeeee</p>
+              <p class="tech"><b>Tools:</b> After Effects · Motion Design</p>
+            </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="arduino" class="projects-section band light">
+    <div class="section-inner">
+      <h2>Arduino & Hardware</h2>
+      <div class="grid gallery-grid">
+        <article class="grid-card">
+            <figure class="grid-media">
+              <img src="images/tft.webp" alt="TFT display project">
+              <figcaption>TFT Paint app <span class="badge small">TFT</span></figcaption>
+            </figure>
+            <div class="grid-body">
+              <p class="muted">Small paint app with a few colors, eraser tool and layering</p>
+              <p class="tech">Arduino · TFT · SPI</p>
+            </div>
+        </article>
+
+        <article class="grid-card">
+            <figure class="grid-media">
+              <img src="images/micro.jpg" alt="seven segment display project">
+              <figcaption>7-LED Display Driver <span class="badge small">C</span></figcaption>
+            </figure>
+            <div class="grid-body">
+              <p class="muted">Microcontroller code in C being showcased with a 7 LED display</p>
+              <p class="tech">C · AVR/Arduino · Bitwise</p>
+            </div>
+        </article>
+
+        <article class="grid-card">
+            <figure class="grid-media">
+              <img src="images/mic.webp" alt="final PCB of microphone project">
+              <figcaption>Microphone PCB <span class="badge small">Solder</span></figcaption>
+            </figure>
+            <div class="grid-body">
+              <p class="muted">Designed and soldered in house, shipped and manufactured by China</p>
+              <p class="tech">PCB Design · Soldering · Audio Input</p>
+            </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="python" class="projects-section band dark">
+    <div class="section-inner">
+      <h2>Python Projects</h2>
+      <div class="python-list">
+        <article class="python-item">
+            <h3>Advanced Tkinter GUI</h3>
+            <p class="muted">Polished GUI skills in Tkinter for custom needs</p>
+            <p class="tech">Python · Tkinter</p>  
+            <img src="images/tkinter.webp" alt="Tkinter GUI">
+        </article>
+
+        <article class="python-item">
+            <h3>DOOM in Pygame</h3>
+            <p class="muted">As a wise man once said "If it has a screen it can run DOOM"</p>
+            <p class="tech">Python · Pygame</p>
+            <img src="images/doom.png" alt="DOOM">
+        </article>
+
+        <article class="python-item">
+            <h3>Face Detection with OpenCV</h3>
+            <p class="muted">Prototype that uses OpenCV to detect faces from webcam</p>
+            <p class="tech">Python · OpenCV</p>
+            <img src="images/opencv.jpg" alt="Face Recognition">
+         </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+  <footer>
+  <div class="footer-links">
+    <a href="mailto:alexturcanu03@gmail.com">E-Mail</a>
+    <a href="https://linkedin.com/in/alex-turcanu-377642295" target="_blank">LinkedIn</a>
+    <span>Chisinau, Moldova</span>
+  </div>
+  <p class="copyright">© 2025 Alex Țurcanu</p>
+</footer>
+
+</body>
+</html>
